@@ -1,2 +1,11 @@
 Komisja obwodowa: peripherial committee
+
 Komisja okręgowa: district committee
+
+Sejm: parliament
+
+Senat: senate
+
+obwód: periphery
+
+okręg: district
