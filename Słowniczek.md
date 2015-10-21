@@ -15,3 +15,7 @@ gmina: commune
 powiat: county
 
 województwo: province
+
+urna: ballot box
+
+koperta: envelope
