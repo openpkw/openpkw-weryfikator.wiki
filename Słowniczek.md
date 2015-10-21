@@ -9,3 +9,9 @@ Senat: senate
 obwód: periphery
 
 okręg: district
+
+gmina: commune
+
+powiat: county
+
+województwo: province
