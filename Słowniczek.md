@@ -19,3 +19,5 @@ województwo: province
 urna: ballot box
 
 koperta: envelope
+
+Komitet wyborczy: election committee
